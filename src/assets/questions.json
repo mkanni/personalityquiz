@@ -1,0 +1,154 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "When faced with a challenge, what do you typically do?",
+      "options": [
+        { "text": "Take charge and organize a solution", "fruit": "apple" },
+        { "text": "Make everyone laugh to lighten the mood", "fruit": "banana" },
+        { "text": "Think deeply about all possibilities", "fruit": "grapes" },
+        { "text": "Jump into action immediately", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "How do you spend your ideal weekend?",
+      "options": [
+        { "text": "Completing planned tasks and organizing", "fruit": "apple" },
+        { "text": "Hanging out with friends and having fun", "fruit": "banana" },
+        { "text": "Creating art or exploring creative hobbies", "fruit": "grapes" },
+        { "text": "Exploring new places and trying new experiences", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "What is your strongest trait?",
+      "options": [
+        { "text": "Leadership and decisiveness", "fruit": "apple" },
+        { "text": "Making people feel comfortable and happy", "fruit": "banana" },
+        { "text": "Depth of thought and emotional intelligence", "fruit": "grapes" },
+        { "text": "Courage and willingness to take risks", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "In a group project, you naturally:",
+      "options": [
+        { "text": "Lead and delegate tasks", "fruit": "apple" },
+        { "text": "Keep morale high with humor and support", "fruit": "banana" },
+        { "text": "Bring creative and thoughtful ideas", "fruit": "grapes" },
+        { "text": "Push for new and bold approaches", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "What motivates you the most?",
+      "options": [
+        { "text": "Achievement and reaching goals", "fruit": "apple" },
+        { "text": "Connecting with others and sharing laughter", "fruit": "banana" },
+        { "text": "Personal growth and self-expression", "fruit": "grapes" },
+        { "text": "Freedom and new adventures", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "How do you handle stress?",
+      "options": [
+        { "text": "Create a plan and tackle it systematically", "fruit": "apple" },
+        { "text": "Talk to friends and use humor to cope", "fruit": "banana" },
+        { "text": "Reflect and process emotions deeply", "fruit": "grapes" },
+        { "text": "Do something active and physical", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "What type of environment makes you most productive?",
+      "options": [
+        { "text": "Well-organized and structured", "fruit": "apple" },
+        { "text": "Collaborative and social", "fruit": "banana" },
+        { "text": "Quiet and introspective", "fruit": "grapes" },
+        { "text": "Dynamic and stimulating", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "When learning something new, you prefer to:",
+      "options": [
+        { "text": "Follow a clear, step-by-step guide", "fruit": "apple" },
+        { "text": "Learn with a buddy or group", "fruit": "banana" },
+        { "text": "Explore and experiment independently", "fruit": "grapes" },
+        { "text": "Jump in and learn by doing", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 9,
+      "question": "What do you value most in relationships?",
+      "options": [
+        { "text": "Respect and reliability", "fruit": "apple" },
+        { "text": "Fun and shared laughter", "fruit": "banana" },
+        { "text": "Deep understanding and emotional support", "fruit": "grapes" },
+        { "text": "Excitement and shared adventures", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Your ideal career would involve:",
+      "options": [
+        { "text": "Management and strategic planning", "fruit": "apple" },
+        { "text": "Working with people and team dynamics", "fruit": "banana" },
+        { "text": "Innovation and creative problem-solving", "fruit": "grapes" },
+        { "text": "Exploration and breaking new ground", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 11,
+      "question": "How do you react to failure?",
+      "options": [
+        { "text": "Analyze what went wrong and fix it", "fruit": "apple" },
+        { "text": "Laugh it off and move forward with others", "fruit": "banana" },
+        { "text": "Reflect on the experience and grow from it", "fruit": "grapes" },
+        { "text": "See it as a learning opportunity and try again", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "What is your approach to life philosophy?",
+      "options": [
+        { "text": "Discipline and excellence", "fruit": "apple" },
+        { "text": "Enjoy the moment with others", "fruit": "banana" },
+        { "text": "Find meaning and depth in experiences", "fruit": "grapes" },
+        { "text": "Embrace change and growth", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 13,
+      "question": "When you see an opportunity, you:",
+      "options": [
+        { "text": "Evaluate all factors before acting", "fruit": "apple" },
+        { "text": "Share it with friends and collaborate", "fruit": "banana" },
+        { "text": "Consider the deeper implications first", "fruit": "grapes" },
+        { "text": "Seize it immediately", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 14,
+      "question": "What drives you crazy the most?",
+      "options": [
+        { "text": "Disorganization and inefficiency", "fruit": "apple" },
+        { "text": "Being alone for too long", "fruit": "banana" },
+        { "text": "Shallow conversations and superficiality", "fruit": "grapes" },
+        { "text": "Being stuck in one place or routine", "fruit": "orange" }
+      ]
+    },
+    {
+      "id": 15,
+      "question": "If you could change one thing about the world, it would be:",
+      "options": [
+        { "text": "Better systems and organization", "fruit": "apple" },
+        { "text": "More kindness and connection", "fruit": "banana" },
+        { "text": "More room for creativity and expression", "fruit": "grapes" },
+        { "text": "More courage and bold new ideas", "fruit": "orange" }
+      ]
+    }
+  ]
+}
